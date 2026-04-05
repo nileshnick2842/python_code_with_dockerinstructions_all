@@ -11,7 +11,7 @@ COPY requirements.txt .
 
 RUN pip install --no-cache-dir -r requirements.txt
 
-ADD https://raw.githubusercontent.com/nileshnick2842/devops-dashboard/master/banner.txt /app/banner.txt
+ADD https://raw.githubusercontent.com/nileshnick2842/python_code_with_dockerinstructions_all/master/banner.txt /app/banner.txt
 
 COPY devops_code.py .
 
